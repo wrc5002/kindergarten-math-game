@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kindergarten Math Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section id="home-screen" class="card">
+        <p class="eyebrow">Math practice</p>
+        <h1>Star Math Adventure</h1>
+        <p class="intro">
+          Practice addition and subtraction with friendly, bite-sized rounds.
+        </p>
+        <fieldset class="mode-picker">
+          <legend>Choose a practice type</legend>
+          <label>
+            <input type="radio" name="mode" value="mixed" checked />
+            Mixed
+          </label>
+          <label>
+            <input type="radio" name="mode" value="addition" />
+            Addition
+          </label>
+          <label>
+            <input type="radio" name="mode" value="subtraction" />
+            Subtraction
+          </label>
+        </fieldset>
+        <button id="start-button" class="primary-button">Start Playing</button>
+      </section>
+
+      <section id="game-screen" class="card hidden">
+        <div id="animation-layer" class="animation-layer" aria-hidden="true"></div>
+        <div class="round-header">
+          <p id="progress-text">Question 1 of 8</p>
+          <p id="score-text">Score: 0</p>
+        </div>
+        <div id="visual-aid" class="visual-aid" aria-hidden="true"></div>
+        <h2 id="problem-text">2 + 3 = ?</h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback"></p>
+      </section>
+
+      <section id="summary-screen" class="card hidden">
+        <p class="eyebrow">Round complete</p>
+        <h2 id="summary-title">Great job!</h2>
+        <p id="summary-text"></p>
+        <button id="play-again-button" class="primary-button">Play Again</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
